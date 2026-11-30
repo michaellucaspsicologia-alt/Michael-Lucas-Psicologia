@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#F5F0E6">
+  <meta name="description" content="Psicólogo Michael Lucas - CRP 11/20599. Psicoterapia online baseada em evidências.">
+
+  <title>Psicólogo Michael Lucas | Psicologia Clínica</title>
+
+  <!-- Tipografia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Google Agenda -->
+  <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+  <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+
+  <style>
+    /* ========================================
+       IDENTIDADE VISUAL
+    ======================================== */
+    :root {
+      --green: #0E362A;
+      --green-dark: #07221A;
+      --green-light: #1A5442;
+
+      --gold: #B79A52;
+      --gold-light: #D5C18A;
+
+      --ivory: #F5F0E6;
+      --ivory-light: #FBF8F1;
+      --ivory-dark: #EDE5D6;
+
+      --text: #192520;
+      --muted: #4A5650;
+      --border: #D8D0C0;
+
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+
+      --container: 1240px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      background: var(--ivory);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 16.5px;
+      line-height: 1.7;
+      font-weight: 450;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--green);
+    }
+
+    p {
+      color: var(--muted);
+      font-weight: 450;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 64px));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin: 0 auto 54px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::after {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .section-heading h2 {
+      font-size: clamp(32px, 4vw, 48px);
+      margin-bottom: 18px;
+    }
+
+    .section-heading p {
+      max-width: 580px;
+      margin: auto;
+      font-size: 16.5px;
+    }
+
+    .gold-line {
+      width: 82px;
+      height: 2px;
+      background: var(--gold);
+      margin: 24px 0;
+    }
+
+    /* ========================================
+       BOTÕES
+    ======================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 52px;
+      padding: 13px 25px;
+      border: 1px solid transparent;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--green-light);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--green);
+      border-color: var(--green);
+    }
+
+    .btn-outline:hover {
+      background: rgba(14, 54, 42, .06);
+    }
+
+    .btn svg {
+      width: 19px;
+      height: 19px;
+      flex-shrink: 0;
+    }
+
+    /* ========================================
+       CABEÇALHO
+    ======================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(245, 240, 230, .96);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1440px;
+      width: calc(100% - 80px);
+      min-height: 100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 20px;
+      color: var(--green);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .brand-crp {
+      font-family: var(--sans);
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(16px, 2vw, 32px);
+    }
+
+    .nav-links a {
+      position: relative;
+      font-size: 13.5px;
+      font-weight: 500;
+      white-space: nowrap;
+      color: var(--text);
+      transition: color .2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--green);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -12px;
+      width: 100%;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .header-cta {
+      min-height: 50px;
+      padding: 12px 22px;
+      font-size: 13.5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border);
+      background: transparent;
+      border-radius: 50%;
+      color: var(--green);
+      cursor: pointer;
+    }
+
+    .menu-toggle svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    /* ========================================
+       HERO
+    ======================================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-inner {
+      min-height: 590px;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      padding: 75px 0 85px;
+    }
+
+    .hero-content .eyebrow {
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      max-width: 720px;
+      font-size: clamp(42px, 5.4vw, 76px);
+      letter-spacing: -.045em;
+      line-height: 1.04;
+      margin-bottom: 26px;
+    }
+
+    .hero h1 em {
+      font-weight: 400;
+      color: var(--green);
+    }
+
+    .hero-description {
+      max-width: 590px;
+      font-size: clamp(16px, 1.5vw, 19px);
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hero-visual {
+      position: absolute;
+      top: 0;
+      right: calc((100vw - min(var(--container), 100vw - 64px)) / -2);
+      width: 49%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--ivory);
+      border-radius: 48% 0 0 48%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.92;
+    }
+
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        var(--ivory) 0%,
+        rgba(245,240,230,.2) 15%,
+        transparent 50%
+      );
+      pointer-events: none;
+    }
+
+    /* ========================================
+       ÁREAS DE ATUAÇÃO
+    ======================================== */
+    .areas {
+      background: var(--ivory);
+    }
+
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .area-card {
+      padding: 34px 30px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: rgba(251,248,241,.7);
+      transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease, background .3s ease;
+    }
+
+    .area-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-6px);
+      background: var(--ivory-light);
+      box-shadow: 0 12px 30px rgba(14, 54, 42, 0.1);
+    }
+
+    .area-icon {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 25px;
+      color: var(--green);
+    }
+
+    .area-icon svg {
+      width: 100%;
+      height: 100%;
+      stroke-width: 1.3;
+    }
+
+    .area-card h3 {
+      font-size: 21px;
+      margin-bottom: 15px;
+    }
+
+    .area-card p {
+      font-size: 15.5px;
+      line-height: 1.75;
+    }
+
+    /* ========================================
+       SOBRE MIM
+    ======================================== */
+    .about {
+      background: var(--ivory-light);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .about-content h2 {
+      font-size: clamp(30px, 3.5vw, 42px);
+      margin-bottom: 22px;
+    }
+
+    .meta-box {
+      margin-bottom: 25px;
+      border-left: 3px solid var(--green);
+      padding-left: 16px;
+    }
+
+    .meta-title {
+      font-family: var(--sans);
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 8px;
+    }
+
+    .meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .meta-item {
+      font-size: 15.5px;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .meta-item span {
+      color: var(--muted);
+      font-weight: 450;
+    }
+
+    /* ========================================
+       ABORDAGEM
+    ======================================== */
+    .approach {
+      background: var(--ivory);
+    }
+
+    .approach-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 50px;
+    }
+
+    .approach-header h2 {
+      font-size: clamp(32px, 4vw, 46px);
+      margin-bottom: 15px;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .approach-card-item {
+      background: var(--ivory-light);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--green);
+      padding: 30px 24px;
+      border-radius: 14px;
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+
+    .approach-card-item:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(14, 54, 42, 0.08);
+    }
+
+    .approach-card-item strong {
+      display: block;
+      color: var(--green);
+      font-size: 18px;
+      font-family: var(--serif);
+      margin-bottom: 12px;
+    }
+
+    .approach-card-item span {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* ========================================
+       INVESTIMENTO
+    ======================================== */
+    .pricing {
+      background: var(--ivory);
+      border-top: 1px solid var(--border);
+    }
+
+    .pricing .section-heading {
+      margin-bottom: 58px;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+      align-items: stretch;
+      transition: all 0.3s ease;
+    }
+
+    @media (min-width: 901px) {
+      .pricing-grid:hover .price-card:not(:hover) {
+        filter: blur(4px);
+        opacity: 0.55;
+        transform: scale(0.98);
+      }
+    }
+
+    .price-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-width: 0;
+      padding: 36px 30px 30px;
+      border: 1px solid #CFC6B5;
+      border-radius: 24px;
+      background: rgba(251,248,241,.85);
+      text-align: center;
+      transition: transform .3s ease, filter .3s ease, opacity .3s ease, border-color .3s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold);
+      filter: blur(0px) !important;
+      opacity: 1 !important;
+      z-index: 2;
+    }
+
+    .price-card.featured {
+      border: 2px solid var(--gold);
+      background: var(--ivory-light);
+      padding-top: 54px;
+    }
+
+    .popular-badge {
+      position: absolute;
+      top: -1px;
+      left: -1px;
+      right: -1px;
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--green);
+      color: white;
+      border-radius: 22px 22px 0 0;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .04em;
+    }
+
+    .popular-badge svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .price-icon {
+      width: 52px;
+      height: 52px;
+      color: var(--green);
+      margin: 0 auto 20px;
+    }
+
+    .price-icon svg {
+      width: 100%;
+      height: 100%;
+      stroke-width: 1.4;
+    }
+
+    .price-card h3 {
+      font-family: var(--sans);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .price-amount {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: clamp(38px, 4vw, 60px);
+      line-height: 1.2;
+      letter-spacing: -.04em;
+      white-space: nowrap;
+    }
+
+    .price-amount small {
+      font-size: 23px;
+      letter-spacing: 0;
+    }
+
+    .price-divider {
+      width: 100px;
+      height: 1px;
+      background: var(--gold);
+      margin: 14px auto 24px;
+    }
+
+    .price-description {
+      min-height: 88px;
+      margin-bottom: 24px;
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
+
+    .price-note {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+
+    .price-pill {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 30px;
+      background: var(--green);
+      color: white;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .price-card .btn {
+      width: 100%;
+      font-size: 13.5px;
+    }
+
+    .price-card .btn-outline {
+      background: transparent;
+      border-color: var(--green);
+    }
+
+    .price-card .btn-outline:hover {
+      background: var(--green);
+      color: white;
+    }
+
+    .price-per-session {
+      margin: -4px 0 18px;
+      color: var(--green);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    /* ========================================
+       INFORMAÇÕES PRÁTICAS
+    ======================================== */
+    .practical {
+      padding-top: 20px;
+      background: var(--ivory);
+    }
+
+    .practical-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .practical-card {
+      padding: 34px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--ivory-light);
+    }
+
+    .practical-card h3 {
+      font-size: 24px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--gold);
+    }
+
+    .practical-card ul,
+    .practical-card ol {
+      padding-left: 20px;
+    }
+
+    .practical-card li {
+      padding-left: 4px;
+      margin-bottom: 14px;
+      color: var(--muted);
+      font-size: 15.5px;
+      line-height: 1.75;
+    }
+
+    .practical-card li strong {
+      color: var(--green);
+    }
+
+    /* ========================================
+       CONTATO
+    ======================================== */
+    .contact {
+      padding: 75px 0;
+      background: var(--green);
+      text-align: center;
+    }
+
+    .contact .eyebrow {
+      color: var(--gold-light);
+    }
+
+    .contact h2 {
+      max-width: 720px;
+      margin: 0 auto 20px;
+      color: var(--ivory);
+      font-size: clamp(34px, 4vw, 48px);
+    }
+
+    .contact p {
+      max-width: 550px;
+      margin: 0 auto 30px;
+      color: rgba(255,255,255,.8);
+      font-size: 16.5px;
+    }
+
+    .contact .btn {
+      background: var(--ivory);
+      color: var(--green);
+    }
+
+    .contact .btn:hover {
+      background: white;
+    }
+
+    /* ========================================
+       RODAPÉ
+    ======================================== */
+    .footer {
+      padding: 40px 0;
+      background: var(--green-dark);
+      color: var(--ivory);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .footer-info {
+      color: rgba(255,255,255,.9);
+      font-size: 14px;
+      line-height: 1.6;
+      font-family: var(--serif);
+    }
+
+    .footer-social {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ivory);
+      transition: color .2s ease, transform .2s ease;
+    }
+
+    .footer-social:hover {
+      color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .footer-social svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+      color: rgba(255,255,255,.85);
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    /* ========================================
+       TRANSIÇÃO SUAVE TIPO POWERPOINT AO SCROLLAR
+    ======================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity 1.1s cubic-bezier(0.25, 1, 0.5, 1), transform 1.1s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* ========================================
+       RESPONSIVIDADE
+    ======================================== */
+    @media (max-width: 1150px) {
+      .nav-container {
+        width: calc(100% - 48px);
+      }
+      .nav-links {
+        gap: 16px;
+      }
+      .nav-links a {
+        font-size: 12.5px;
+      }
+      .header-cta {
+        padding-inline: 17px;
+      }
+      .hero-inner {
+        min-height: 550px;
+      }
+      .price-card {
+        padding-inline: 20px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        width: min(100% - 48px, 700px);
+      }
+      .nav-container {
+        min-height: 82px;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 14px 24px 22px;
+        background: var(--ivory);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .nav-links a {
+        padding: 13px 0;
+        font-size: 14.5px;
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links a:last-child {
+        border-bottom: none;
+      }
+      .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .header-cta {
+        margin-left: auto;
+      }
+      .hero-inner {
+        min-height: 570px;
+        grid-template-columns: 1fr;
+      }
+      .hero-content {
+        max-width: 650px;
+        padding: 75px 0;
+      }
+      .hero-visual {
+        width: 56%;
+        right: -24px;
+        opacity: .45;
+      }
+      .hero-content {
+        z-index: 2;
+      }
+      .areas-grid,
+      .approach-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .price-card.featured {
+        grid-column: auto;
+        grid-row: auto;
+      }
+      .practical-grid {
+        grid-template-columns: 1fr;
+      }
+      .section {
+        padding: 80px 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: calc(100% - 40px);
+      }
+      .nav-container {
+        width: calc(100% - 32px);
+        gap: 12px;
+      }
+      .header-cta {
+        display: none;
+      }
+      .hero-inner {
+        min-height: 0;
+      }
+      .hero-content {
+        padding: 66px 0 54px;
+      }
+      .hero h1 {
+        font-size: clamp(39px, 11vw, 55px);
+      }
+      .hero-description {
+        font-size: 16px;
+      }
+      .hero-visual {
+        width: 100%;
+        right: -25%;
+        opacity: .25;
+      }
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .areas-grid,
+      .approach-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .section {
+        padding: 65px 0;
+      }
+      .section-heading h2 {
+        font-size: 34px;
+      }
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+      }
+      .footer-links {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======================================
+       CABEÇALHO
+  ======================================= -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#home" class="brand" aria-label="Psicólogo Michael Lucas - início">
+        <span class="brand-name">Psicólogo Michael Lucas</span>
+        <span class="brand-crp">CRP: 11/20599</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#home" class="active">Home</a>
+        <a href="#sobre-mim">Sobre Mim</a>
+        <a href="#abordagem">Abordagem</a>
+        <a href="#especialidades">Áreas de Atuação</a>
+        <a href="#informacoes">Informações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a href="#valores" class="btn btn-primary header-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="16" rx="2"/>
+          <path d="M16 3V7M8 3V7M3 11H21"/>
+        </svg>
+        Agendar Consulta
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 7H20M4 12H20M4 17H20"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================================
+         APRESENTAÇÃO (Hero Intacto)
+    ======================================= -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Cuidado • Ciência • Acolhimento</span>
+          <h1>
+            Liberte-se do ciclo de
+            <em>ansiedade e procrastinação.</em>
+          </h1>
+          <p class="hero-description">
+            Entenda o que está por trás desses desafios e aprenda
+            estratégias eficazes para construir uma vida mais leve,
+            equilibrada e significativa.
+          </p>
+          <div class="hero-actions">
+            <a href="#valores" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="2"/>
+                <path d="M16 3V7M8 3V7M3 11H21"/>
+              </svg>
+              Agendar Sua Consulta
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#abordagem" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 11V16M12 8H12.01"/>
+              </svg>
+              Como funciona a terapia comigo
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img src="Monograma ML Botânico em Aquarela Dourada.webp" alt="Monograma Michael Lucas">
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         ÁREAS DE ATUAÇÃO
+    ======================================== -->
+    <section class="section areas" id="especialidades">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Acompanhamento psicológico</span>
+          <h2>Áreas de Atuação</h2>
+          <p>
+            Um processo terapêutico voltado à compreensão dos padrões
+            emocionais e comportamentais que interferem na sua qualidade de vida.
+          </p>
+        </div>
+
+        <div class="areas-grid">
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 12V24L32 28"/></svg>
+            </div>
+            <h3>Autocobrança</h3>
+            <p>Manejo de exigências internas excessivas e construção de autocompaixão para uma rotina mais equilibrada.</p>
+          </article>
+
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M24 42S4 30 4 17C4 5 19 3 24 15C29 3 44 5 44 17C44 30 24 42 24 42Z"/></svg>
+            </div>
+            <h3>Ciúmes</h3>
+            <p>Investigação de inseguranças e padrões relacionais para o fortalecimento da confiança mútua e autonomia.</p>
+          </article>
+
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="20" cy="24" r="10"/><circle cx="28" cy="24" r="10"/></svg>
+            </div>
+            <h3>Conflitos Amorosos</h3>
+            <p>Aprimoramento da comunicação interpessoal e resolução saudável de impasses na relação a dois.</p>
+          </article>
+
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M24 5C14 5 7 13 7 23C7 31 13 37 20 39V43H28V39C35 37 41 31 41 23C41 13 34 5 24 5Z"/><path d="M17 20C17 16 20 13 24 13M24 13V29M18 33H30M20 37H28"/></svg>
+            </div>
+            <h3>Perfeccionismo</h3>
+            <p>Desconstrução de metas rígidas e irreais que geram paralisia, exaustão e sofrimento emocional.</p>
+          </article>
+
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 13V24L32 29"/><path d="M9 9L14 14M39 9L34 14"/></svg>
+            </div>
+            <h3>Procrastinação</h3>
+            <p>Investigação dos bloqueios emocionais e comportamentais por trás do adiamento de tarefas.</p>
+          </article>
+
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M24 8v32M12 20h24"/></svg>
+            </div>
+            <h3>Relacionamento Abusivo</h3>
+            <p>Acolhimento, resgate da autoestima e fortalecimento para o estabelecimento de limites e autonomia.</p>
+          </article>
+
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 24h24M24 12v24"/></svg>
+            </div>
+            <h3>TDAH</h3>
+            <p>Estratégias práticas de manejo de atenção, organização da rotina e regulação executiva para adultos.</p>
+          </article>
+
+          <article class="area-card reveal">
+            <div class="area-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M24 5C19 1 13 4 13 10C6 9 3 16 6 21C0 27 4 35 11 35C13 42 20 44 24 40C28 44 35 42 37 35C44 35 48 27 42 21C45 16 42 9 35 10C35 4 29 1 24 5Z"/><path d="M24 5V41M15 16L20 21M33 16L28 21M12 27L19 28M36 27L29 28"/></svg>
+            </div>
+            <h3>Transtorno de Ansiedade Generalizada</h3>
+            <p>Compreensão dos gatilhos ansiosos, manejo da ruminação mental e ferramentas para recuperar a tranquilidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         SOBRE MIM (Sem foto e sem frase adicional)
+    ======================================== -->
+    <section class="section about" id="sobre-mim">
+      <div class="container about-container">
+        <div class="about-content reveal">
+          <span class="eyebrow">Sobre mim</span>
+          <div class="gold-line" style="margin-top: 0;"></div>
+
+          <div class="meta-box">
+            <div class="meta-title">Informações Pessoais e Profissionais</div>
+            <div class="meta-list">
+              <div class="meta-item">Nome: <span>Michael Lucas Sousa Ferreira</span></div>
+              <div class="meta-item">Registro: <span>Psicólogo Clínico • CRP 11/20599</span></div>
+              <div class="meta-item">Especialização: <span>Pós-graduação em Neuropsicologia</span></div>
+            </div>
+          </div>
+
+          <div class="meta-box">
+            <div class="meta-title">Atuação e Experiência</div>
+            <div class="meta-list">
+              <div class="meta-item">Público: <span>Jovens e Adultos</span></div>
+              <div class="meta-item">Abrangência: <span>Atendimentos no Brasil e internacionalmente desde 2023</span></div>
+              <div class="meta-item">Abordagem: <span>Prática embasada em ciência e evidências</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         ABORDAGEM
+    ======================================== -->
+    <section class="section approach" id="abordagem">
+      <div class="container">
+        <div class="approach-header reveal">
+          <span class="eyebrow">Abordagem terapêutica</span>
+          <h2>Psicologia baseada em evidências</h2>
+        </div>
+
+        <div class="approach-grid">
+          <div class="approach-card-item reveal">
+            <strong>Terapia Cognitivo-Comportamental (TCC)</strong>
+            <span>Identificação e reestruturação de pensamentos disfuncionais e padrões comportamentais limitantes.</span>
+          </div>
+
+          <div class="approach-card-item reveal">
+            <strong>Terapia de Aceitação e Compromisso (ACT)</strong>
+            <span>Desenvolvimento de flexibilidade psicológica e ações alinhadas aos seus valores fundamentais.</span>
+          </div>
+
+          <div class="approach-card-item reveal">
+            <strong>Terapia dos Esquemas</strong>
+            <span>Investigação e ressignificação de necessidades emocionais profundas originadas na infância.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         INVESTIMENTO
+    ======================================== -->
+    <section class="section pricing" id="valores">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Investimento no seu bem-estar</span>
+          <h2>Um cuidado contínuo, com condições flexíveis.</h2>
+          <p>
+            Conheça as modalidades de atendimento e escolha a opção
+            que melhor se adapta às suas necessidades.
+          </p>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <!-- Sessão avulsa -->
+          <article class="price-card">
+            <div>
+              <div class="price-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true">
+                  <rect x="7" y="10" width="34" height="32" rx="3"/>
+                  <path d="M16 5V15M32 5V15M7 20H41"/>
+                  <path d="M15 27H18M24 27H27M33 27H36M15 34H18M24 34H27"/>
+                </svg>
+              </div>
+              <h3>Sessão Avulsa</h3>
+              <div class="price-amount">
+                <small>R$</small> 130
+              </div>
+              <div class="price-divider"></div>
+              <p class="price-description">
+                Ideal para quem deseja iniciar o processo terapêutico
+                ou realizar uma sessão pontual.
+              </p>
+            </div>
+            <div>
+              <a href="https://calendar.app.google/y8FHrAPyobDWTP218"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn-primary">
+                Agendar Sessão
+              </a>
+              <span class="price-note">
+                Escolha o horário diretamente na agenda.
+              </span>
+            </div>
+          </article>
+
+          <!-- Pacote de 4 sessões -->
+          <article class="price-card featured">
+            <span class="popular-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path d="M12 3L15 9L22 10L17 15L18 22L12 19L6 22L7 15L2 10L9 9L12 3Z"/>
+              </svg>
+              Mais Escolhido
+            </span>
+            <div>
+              <div class="price-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true">
+                  <rect x="5" y="8" width="34" height="32" rx="3"/>
+                  <path d="M14 3V13M30 3V13M5 18H39"/>
+                  <path d="M13 25H16M22 25H25M13 32H16"/>
+                  <circle cx="36" cy="35" r="10" fill="#F5F0E6"/>
+                  <path d="M31 35L34 38L41 31"/>
+                </svg>
+              </div>
+              <h3>Pacote de 4 Sessões</h3>
+              <div class="price-amount">
+                <small>R$</small> 480
+              </div>
+              <div class="price-divider"></div>
+              <p class="price-description">
+                Economia e constância para um acompanhamento
+                terapêutico contínuo.
+              </p>
+            </div>
+            <div>
+              <div class="price-pill">
+                Equivale a R$ 120 por sessão
+              </div>
+              <a href="https://wa.me/5585988165644?text=Olá%20Michael!%20Gostaria%20de%20iniciar%20o%20Pacote%20de%204%20Sessões%20(R%24%20480%2C00).%20Quais%20horários%20você%20tem%20disponíveis%3F"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn-primary"
+                 style="margin-top: 14px;">
+                Escolher Pacote
+              </a>
+              <span class="price-note">
+                Agendamento de horário fixo via WhatsApp.
+              </span>
+            </div>
+          </article>
+
+          <!-- Pacote trimestral -->
+          <article class="price-card">
+            <div>
+              <div class="price-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true">
+                  <rect x="5" y="8" width="34" height="32" rx="3"/>
+                  <path d="M14 3V13M30 3V13M5 18H39"/>
+                  <path d="M13 25H16M22 25H25M13 32H16"/>
+                  <circle cx="36" cy="35" r="10" fill="#F5F0E6"/>
+                  <path d="M36 29V35L40 38"/>
+                </svg>
+              </div>
+              <h3>Pacote Trimestral</h3>
+              <div class="price-amount">
+                <small>R$</small> 1.320
+              </div>
+              <div class="price-divider"></div>
+              <p class="price-description">
+                12 sessões para um acompanhamento contínuo
+                e estruturado.
+              </p>
+            </div>
+            <div>
+              <div class="price-per-session">
+                R$ 110 por sessão
+              </div>
+              <a href="https://wa.me/5585988165644?text=Olá%20Michael!%20Gostaria%20de%20iniciar%20o%20Pacote%20Trimestral%20(12%20sessões%20-%20R%24%201.320%2C00).%20Podemos%20combinar%20os%20horários%3F"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn-outline">
+                Escolher Pacote
+              </a>
+              <span class="price-note">
+                Agendamento de horário fixo via WhatsApp.
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         INFORMAÇÕES PRÁTICAS
+    ======================================== -->
+    <section class="section practical" id="informacoes">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Informações importantes</span>
+          <h2>Como funciona o atendimento</h2>
+          <p>
+            Informações sobre a modalidade, a duração das sessões
+            e o processo de agendamento.
+          </p>
+        </div>
+
+        <div class="practical-grid">
+          <article class="practical-card reveal">
+            <h3>Informações de Atendimento</h3>
+            <ul>
+              <li><strong>Modalidade:</strong> atendimento psicológico online, por videochamada.</li>
+              <li><strong>Duração:</strong> 50 minutos por sessão.</li>
+              <li><strong>Horários:</strong> terça a sexta, das 14h às 20h; sábado, das 08h às 12h.</li>
+              <li><strong>Pagamento:</strong> Pix ou cartão de crédito.</li>
+            </ul>
+          </article>
+
+          <article class="practical-card reveal">
+            <h3>Como agendar</h3>
+            <ol>
+              <li>
+                <strong>Sessão avulsa:</strong>
+                escolha o horário disponível diretamente na agenda.
+              </li>
+              <li>
+                <strong>Pacotes:</strong>
+                entre em contato pelo WhatsApp para combinar
+                o horário fixo de atendimento.
+              </li>
+              <li>
+                Antes da primeira sessão, você receberá as
+                orientações necessárias para a videochamada.
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         CONTATO
+    ======================================== -->
+    <section class="contact" id="contato">
+      <div class="container reveal">
+        <span class="eyebrow">Vamos conversar</span>
+        <h2>Um espaço para você compreender o que está vivendo.</h2>
+        <p>
+          Entre em contato para esclarecer dúvidas sobre o atendimento
+          psicológico e conhecer as possibilidades de acompanhamento.
+        </p>
+        <a href="https://wa.me/5585988165644?text=Olá%2C%20Michael!%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicológico."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+          Falar pelo WhatsApp
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================
+       RODAPÉ
+  ======================================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-info">
+          Michael Lucas Sousa Ferreira<br>
+          Psicólogo - CRP: 11/20599
+        </p>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 24px;">
+        <a href="https://www.instagram.com/michaellucaspsi?lqvp=bWdwZHRvNDF5aGFx" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+
+        <div class="footer-links">
+          <a href="#home">Início</a>
+          <a href="#sobre-mim">Sobre Mim</a>
+          <a href="#valores">Investimento</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================
+       SCRIPTS
+  ======================================== -->
+  <script>
+    // Menu responsivo
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menu");
+      });
+    });
+
+    // Transição suave tipo PowerPoint ao rolar a página (Intersection Observer)
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver(
+        entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.12
+        }
+      );
+
+      revealElements.forEach(element => {
+        revealObserver.observe(element);
+      });
+    } else {
+      revealElements.forEach(element => {
+        element.classList.add("visible");
+      });
+    }
+  </script>
+
+</body>
+</html>
