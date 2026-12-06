@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://michaellucaspsicologia-alt.github.io/Michael-Lucas-Psicologia/sitemap.xml
